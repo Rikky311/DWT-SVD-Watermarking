@@ -1,0 +1,15 @@
+DWT-SVD Watermarking Experiment Report
+
+Parameter,Value
+Cover dimensions,"(512, 512)"
+Watermark dimensions,"(256, 256)"
+Total watermark bits,65536
+Number of one-bits,2101
+Wavelet,Haar
+DWT decomposition level,1
+Embedding factor (af),0.1
+Encryption key,0.5
+
+Image Type,NC,BER,Bit Errors,Total Bits
+Floating-point,1.0,0.0,0,65536
+PNG (8-bit),0.9718528805325789,0.0018768310546875,123,65536
